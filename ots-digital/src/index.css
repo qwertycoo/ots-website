@@ -1,6 +1,5 @@
-/* src/index.css */
 @import "tailwindcss";
-/* your small globals */
+
 html { scroll-behavior: smooth; }
 :root { color-scheme: light; }
 body { @apply bg-white text-slate-800 antialiased; }
